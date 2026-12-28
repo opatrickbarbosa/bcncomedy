@@ -1,1 +1,7 @@
-{ "rewrites": [{ "source": "/admin", "destination": "/admin.html" }, { "source": "/(.*)", "destination": "/index.html" }] }
+{
+  "redirects": [
+    { "source": "/admin", "destination": "/", "permanent": false },
+    { "source": "/admin.html", "destination": "/", "permanent": false }
+  ],
+  "rewrites": [{ "source": "/(.*)", "destination": "/index.html" }]
+}
